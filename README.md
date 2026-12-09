@@ -1,16 +1,33 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**blkxenon/blkxenon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, ich bin Daniel H. 👋
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3300&pause=1100&color=67D9EF&center=true&vCenter=true&width=620&height=55&lines=IT+%26+Technik;PowerShell+%26+Automatisierung;Skripte%2C+Tools+%26+eigene+Projekte">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3300&pause=1100&color=176B92&center=true&vCenter=true&width=620&height=55&lines=IT+%26+Technik;PowerShell+%26+Automatisierung;Skripte%2C+Tools+%26+eigene+Projekte">
+  <img alt="IT & Technik | PowerShell & Automatisierung | Skripte, Tools & eigene Projekte" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3300&pause=1100&color=176B92&center=true&vCenter=true&width=620&height=55&lines=IT+%26+Technik;PowerShell+%26+Automatisierung;Skripte%2C+Tools+%26+eigene+Projekte">
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## Über mich
+
+Hier dreht sich vieles um IT, Technik und alles, was mich sonst noch interessiert. Von PowerShell und kleinen Skripten über Automatisierung bis hin zu eigenen Projekten, die sich aus meinem beruflichen und privaten Alltag ergeben.
+
+## Themen, mit denen ich mich beschäftige
+
+- **PowerShell & Scripting** – Skripte schreiben, anpassen und ausprobieren
+- **Automatisierung** – wiederkehrende Aufgaben einfacher machen
+- **Windows & Microsoft 365** – Administration, Konfiguration und Troubleshooting
+- **Netzwerke & Tools** – praktische Helfer und technische Lösungen
+- **Eigene Projekte** – was gerade interessant ist, auch abseits der IT
+
+## Was du hier findest
+
+Vor allem Skripte, Konfigurationen und Dokumentationen. Dazu kommen nach und nach kleinere Tools, Experimente und Projekte, die ich teilen möchte.
+
+<div align="center">
+
+![Profilaufrufe](https://komarev.com/ghpvc/?username=blkxenon&label=Profilaufrufe&color=1787A7&style=flat-square)
+
+</div>
