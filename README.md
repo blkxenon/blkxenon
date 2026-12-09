@@ -28,6 +28,6 @@ Vor allem Skripte, Konfigurationen und Dokumentationen. Dazu kommen nach und nac
 
 <div align="center">
 
-![Profilaufrufe](https://komarev.com/ghpvc/?username=blkxenon&label=Profilaufrufe&color=1787A7&style=flat-square)
+![Profilaufrufe](https://komarev.com/ghpvc/?username=blkxenon&label=Profilaufrufe&color=1787A7&style=flat)
 
 </div>
