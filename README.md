@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, ich bin Daniel H. 👋
+# Willkommen auf meinem GitHub-Profil 👋
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3300&pause=1100&color=67D9EF&center=true&vCenter=true&width=620&height=55&lines=IT+%26+Technik;PowerShell+%26+Automatisierung;Skripte%2C+Tools+%26+eigene+Projekte">
@@ -22,7 +22,7 @@ Hier dreht sich vieles um IT, Technik und alles, was mich sonst noch interessier
 - **Netzwerke & Tools** – praktische Helfer und technische Lösungen
 - **Eigene Projekte** – was gerade interessant ist, auch abseits der IT
 
-## Was du hier findest
+## Was hier entstehen soll
 
 Vor allem Skripte, Konfigurationen und Dokumentationen. Dazu kommen nach und nach kleinere Tools, Experimente und Projekte, die ich teilen möchte.
 
