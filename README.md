@@ -24,7 +24,7 @@ Hier dreht sich vieles um IT, Technik und alles, was mich sonst noch interessier
 
 ## Was hier entstehen soll
 
-Vor allem Skripte, Konfigurationen und Dokumentationen. Dazu kommen nach und nach kleinere Tools, Experimente und Projekte, die ich teilen möchte.
+Hier landen nach und nach Skripte, Konfigurationen, kleinere Tools und Dokumentationen. Vielleicht auch das eine oder andere Experiment oder Projekt, das ich gerne teilen möchte.
 
 <div align="center">
 
