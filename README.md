@@ -8,6 +8,8 @@
   <img alt="IT & Technik | PowerShell & Automatisierung | Skripte, Tools & eigene Projekte" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3300&pause=1100&color=176B92&center=true&vCenter=true&width=620&height=55&lines=IT+%26+Technik;PowerShell+%26+Automatisierung;Skripte%2C+Tools+%26+eigene+Projekte">
 </picture>
 
+<br>
+
 # Eigene Projekte
 
 <a href="https://blkxenon.github.io/markdown-to-html/" target="_blank" rel="noopener noreferrer">
@@ -17,6 +19,7 @@
 🔒 **Online im Browser nutzbar – Dateien werden zu 100 % lokal konvertiert, ohne Upload und ohne Übertragung an einen Server.**
 
 </div>
+
 
 ## Über mich
 
